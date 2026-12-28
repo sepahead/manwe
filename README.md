@@ -43,8 +43,10 @@ The [workflow guide](docs/WORKFLOWS.md) contains optional setup, API examples, a
 ## How the parts relate
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/architecture-mobile.svg">
-  <img src="assets/architecture.svg" alt="Manwe has independent NumPy references and an optional model workflow. Raw exports need interface evidence before native execution. Downstream adapters remain unimplemented." width="1100">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/architecture-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.svg">
+  <source media="(max-width: 600px)" srcset="assets/architecture-mobile-light.svg">
+  <img src="assets/architecture-light.svg" alt="Manwe has independent NumPy references and an optional model workflow. Raw exports need interface evidence before native execution. Downstream adapters remain unimplemented." width="1100">
 </picture>
 
 <a href="https://raw.githubusercontent.com/sepahead/manwe/main/assets/figures/architecture.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>

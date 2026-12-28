@@ -1,3 +1,3 @@
 # base: https://raw.githubusercontent.com/sepahead/manwe/main/
 image	height	source	source_sha256
-architecture.png	1805	assets/architecture.svg	900f978698337a9b43166772be468e888f9ef47deb8093ba454d78958de2589e
+architecture.png	1805	assets/architecture-light.svg	cba9ab9d161c940c56c2abe018ff21e83cd9a957cb2588f76f79e916a854c687
