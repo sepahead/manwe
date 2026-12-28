@@ -49,6 +49,8 @@ The [workflow guide](docs/WORKFLOWS.md) contains optional setup, API examples, a
   <img src="assets/architecture.svg" alt="Manwe has independent NumPy references and an optional model workflow. Raw exports need interface evidence before native execution. Downstream adapters remain unimplemented." width="1100">
 </picture>
 
+<a href="https://raw.githubusercontent.com/sepahead/manwe/main/assets/figures/architecture.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
+
 [Open the wide SVG](https://raw.githubusercontent.com/sepahead/manwe/main/assets/architecture.svg)
 · [Open the portrait SVG](https://raw.githubusercontent.com/sepahead/manwe/main/assets/architecture-mobile.svg)
 · [Read the architecture](docs/ARCHITECTURE.md)

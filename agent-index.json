@@ -33,12 +33,14 @@
     {"id": "metal-bench", "when": "metal-yolo-tests/ changes; needs macOS with Metal", "command": "make rust-bench-check", "cost": "medium"},
     {"id": "secret-scan", "when": "any change", "command": "python3 scripts/check_secrets.py", "cost": "fast"},
     {"id": "agent-index", "when": "agent-index.json or a path it names changes", "command": "python3 scripts/check_agent_index.py", "cost": "fast"},
-    {"id": "diff-hygiene", "when": "any change", "command": "git diff --check", "cost": "fast"}
+    {"id": "diff-hygiene", "when": "any change", "command": "git diff --check", "cost": "fast"},
+    {"id": "zoom-figures", "when": "README.md, a README figure source, assets/zoom.svg or assets/figures/ changes", "command": "python3 -IBS scripts/zoom_figures.py --check", "cost": "fast"}
   ],
   "generated": [
     {"path": "python/uv.lock", "regenerate": "uv lock in python/, only after an installed compatibility review and a reviewed lock diff"},
     {"path": "Cargo.lock", "regenerate": "cargo update, only after an installed compatibility review and a reviewed lock diff"},
-    {"path": "metal-yolo-tests/Cargo.lock", "regenerate": "cargo update in metal-yolo-tests/, only after an installed compatibility review and a reviewed lock diff"}
+    {"path": "metal-yolo-tests/Cargo.lock", "regenerate": "cargo update in metal-yolo-tests/, only after an installed compatibility review and a reviewed lock diff"},
+    {"path": "assets/figures/", "regenerate": "python3 scripts/zoom_figures.py --write (needs rsvg-convert and Pillow); README zoom buttons open these opaque PNGs"}
   ],
   "frozen": [
     {"path": "assets/archive/", "reason": "historical figures kept as dated records; do not rewrite"}
